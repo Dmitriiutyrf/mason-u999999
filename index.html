@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Марс — кот с характером</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: linear-gradient(160deg, #1a1a2e 0%, #2d1b3d 100%);
+    color: #f0e6f6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    max-width: 640px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    padding: 48px 40px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  }
+  .photo {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 28px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #ff9966, #c0392b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 96px;
+    border: 4px solid rgba(255, 153, 102, 0.4);
+  }
+  h1 {
+    font-size: 2.6em;
+    letter-spacing: 1px;
+    color: #ffb87a;
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    font-style: italic;
+    color: #b79ccf;
+    margin-bottom: 28px;
+    font-size: 1.1em;
+  }
+  p {
+    line-height: 1.7;
+    margin-bottom: 16px;
+    font-size: 1.05em;
+    color: #ddd3e8;
+  }
+  .facts {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 28px;
+  }
+  .fact {
+    background: rgba(255, 153, 102, 0.12);
+    border: 1px solid rgba(255, 153, 102, 0.3);
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-size: 0.9em;
+    color: #ffcfa8;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="photo">🐱</div>
+    <h1>Марс</h1>
+    <div class="subtitle">рыжий исследователь диванных галактик</div>
+    <p>
+      Марс — кот редкого упрямства и бездонного аппетита. Его рыжая шерсть
+      напоминает поверхность красной планеты, за что он и получил своё имя.
+      Днём он спит с достоинством императора, а ночью совершает дерзкие
+      экспедиции по кухонным шкафам.
+    </p>
+    <p>
+      В свободное от сна время Марс изучает солнечные зайчики, охотится на
+      шнурки и ведёт глубокие беседы с птицами за окном. Он убеждён, что мир
+      вращается вокруг него — и, честно говоря, мы не нашли аргументов против.
+    </p>
+    <div class="facts">
+      <span class="fact">Возраст: 4 года</span>
+      <span class="fact">Хобби: сон и еда</span>
+      <span class="fact">Любимое место: тёплая клавиатура</span>
+    </div>
+  </main>
+</body>
+</html>
